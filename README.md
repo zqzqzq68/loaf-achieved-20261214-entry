@@ -6,6 +6,8 @@
 
 A tiny flour-dusted kitchen robot, apron and face white with flour, one glowing eye squinting with pride, hoists a hilariously lopsided sourdough loaf that is sliding off its board. One warm 3D-animated-style picture, centred and readable at a glance: charm first, comedy second, clarity always. The artwork ships as `artwork.jpg` (1024x1024) and `main.py` writes it to `/output/entry.png` for the judge.
 
+The joke lands in one glance: the robot is beaming, the loaf is escaping, and the flour won the fight.
+
 ## Run it
 
 ```sh
